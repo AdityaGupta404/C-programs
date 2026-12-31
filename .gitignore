@@ -1,5 +1,36 @@
-# Compiled C/C++ files
-calculator
-FirstCprogram
-OddEven
+# Method - 1
+===============
+#calculator
+#FirstCprogram
+#OddEven
+#PositiveNegative
 
+# Method - 2
+===============
+# ==========================================
+# .gitignore Quick Revision Notes
+# ==========================================
+#   *   = Wildcard (matches anything)
+#   !   = Exception (do NOT ignore)
+#   /   = Folders only
+#   #   = Comment (ignored by Git, just for humans)
+#
+# Git reads this file from TOP to BOTTOM.
+# Rule order matters: ignore everything first,
+# then add exceptions with !.
+# ==========================================
+
+# 1. Ignore EVERYTHING by default
+#    Catches all compiled executables (calculator, OddEven, a.out)
+#    and hidden macOS/debug files (.DS_Store, *.dSYM).
+*
+
+# 2. Exception: Keep folders
+#    Without this, Git wouldn't look inside subfolders for your code.
+!*/
+
+# 3. Exceptions: Track only the files you want
+!*.c        # Keep all C source files (any name ending in .c)
+!*.h        # Keep all C header files (any name ending in .h)
+!*.md       # Keep Markdown files (like README.md)
+!.gitignore # Keep this .gitignore file itself
