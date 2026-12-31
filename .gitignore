@@ -30,7 +30,11 @@
 !*/
 
 # 3. Exceptions: Track only the files you want
-!*.c        # Keep all C source files (any name ending in .c)
-!*.h        # Keep all C header files (any name ending in .h)
-!*.md       # Keep Markdown files (like README.md)
-!.gitignore # Keep this .gitignore file itself
+!*.c        
+# Keep all C source files (any name ending in .c)
+!*.h        
+# Keep all C header files (any name ending in .h)
+!*.md       
+# Keep Markdown files (like README.md)
+!.gitignore 
+# Keep this .gitignore file itself
