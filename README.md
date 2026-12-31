@@ -1,4 +1,3 @@
-````markdown
 <div align="center">
 
 # 💻 C Programs
@@ -65,4 +64,3 @@ GitHub: [@AdityaGupta404](https://github.com/AdityaGupta404)
 ⭐ **If you find this repo helpful, consider giving it a star!** ⭐
 
 </div>
-````
